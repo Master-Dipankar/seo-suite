@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Raised minimum versions: google-auth 2.63.1, google-api-python-client 2.202.0, google-auth-httplib2 0.4.4,
+  google-ads 35.1.0, lxml_html_clean 0.4.7 (Dependabot #2 to #6). Fresh installs already resolve to these.
+- audit-scan uses actions/checkout v7 (Dependabot #1).
+- Dependabot now groups updates into one weekly pull request per ecosystem.
+
 ## 1.2.0 (2026-11-30)
 
 - Plugin icon, README banner and a link-preview (social) image
