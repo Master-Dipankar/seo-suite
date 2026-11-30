@@ -65,7 +65,7 @@ MIT for this repository's changes. The original authors' notices are in [LICENSE
 
 ## Contributing and issues
 
-Found a bug, an outdated SEO rule, or something that should ask before it acts? [Open an issue](https://github.com/Master-Dipankar/seo-suite/issues/new/choose). Security problems go through [SECURITY.md](SECURITY.md) instead. Every push and pull request runs the [audit scan](.github/workflows/audit-scan.yml), which blocks hidden Unicode characters, ad and partner links, and broken manifests.
+Found a bug, an outdated SEO rule, or something that should ask before it acts? [Open an issue](https://github.com/Master-Dipankar/seo-suite/issues/new/choose). Pull requests are welcome: read [CONTRIBUTING.md](CONTRIBUTING.md) first, since every change is reviewed for safety as well as SEO quality. Security problems go through [SECURITY.md](SECURITY.md) instead. Every push and pull request runs the [audit scan](.github/workflows/audit-scan.yml), which blocks hidden Unicode characters, ad and partner links, and broken manifests.
 
 ## Star history
 
