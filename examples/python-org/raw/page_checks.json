@@ -1,0 +1,134 @@
+{
+  "url": "https://www.python.org/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Welcome to Python.org",
+    "title_length": 21,
+    "title_count": 1,
+    "meta_description": "The official home of the Python Programming Language",
+    "meta_description_length": 52,
+    "h1": [
+      "Functions Defined",
+      "All the Flow You\u2019d Expect",
+      "Compound Data Types",
+      "Intuitive Interpretation",
+      "Quick & Easy to Learn"
+    ],
+    "h1_count": 5,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": null,
+    "canonical_status": "missing",
+    "canonical_note": null,
+    "meta_robots": null,
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 1,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 1,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 204,
+      "without_text": 0,
+      "generic_anchor": 4,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 23,
+      "query_params": []
+    },
+    "html_bytes": 52210,
+    "dom": {
+      "nodes": 831,
+      "max_depth": 16,
+      "max_children": 51,
+      "widest_element": "code"
+    },
+    "open_graph": {
+      "og:type": "website",
+      "og:site_name": "Python.org",
+      "og:title": "Welcome to Python.org",
+      "og:description": "The official home of the Python Programming Language",
+      "og:image": "https://www.python.org/static/opengraph-icon-200x200.png",
+      "og:image:secure_url": "https://www.python.org/static/opengraph-icon-200x200.png",
+      "og:url": "https://www.python.org/"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 393,
+    "words_measured": true,
+    "title_relevance": 0.67,
+    "description_relevance": 0.6
+  },
+  "findings": [
+    {
+      "id": "title-too-short",
+      "severity": "Medium",
+      "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+      "evidence": "21 characters: Welcome to Python.org"
+    },
+    {
+      "id": "missing-canonical",
+      "severity": "Medium",
+      "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+      "evidence": "no <link rel=\"canonical\"> with an href"
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "1 of 1 images: /static/img/python-logo.png",
+      "count": 1
+    },
+    {
+      "id": "multiple-h1",
+      "severity": "Low",
+      "message": "The page has more than one H1. Google says there is no ideal number of headings, so this does not affect Search on its own. Check that the most prominent heading names the page.",
+      "evidence": "5 H1 headings: Functions Defined, All the Flow You\u2019d Expect, Compound Data Types, Intuitive Interpretation, Quick & Easy to Learn",
+      "count": 5
+    },
+    {
+      "id": "generic-anchor-text",
+      "severity": "Low",
+      "message": "Some links in the content use generic text such as \"click here\", which says nothing about where they lead.",
+      "evidence": "4 link(s): \"More\" to https://www.python.org/events/calendars/, \"More\" to https://www.python.org/success-stories/, \"More\" to https://www.python.org/about/apps, \"Learn more\" to https://www.python.org...",
+      "count": 4
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 3,
+    "Low": 2,
+    "total": 5,
+    "checks_run": 47
+  }
+}

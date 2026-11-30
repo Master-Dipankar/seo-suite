@@ -1,16 +1,28 @@
-# seo-suite
+<p align="center">
+  <img src=".github/assets/banner.png" alt="seo-suite: one audited SEO toolkit for Claude Code" width="100%">
+</p>
 
-[![GitHub stars](https://img.shields.io/github/stars/Master-Dipankar/seo-suite?style=flat&logo=github)](https://github.com/Master-Dipankar/seo-suite/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Master-Dipankar/seo-suite?style=flat&logo=github)](https://github.com/Master-Dipankar/seo-suite/network/members)
-[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMaster-Dipankar%2Fseo-suite%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&color=blue)](CHANGELOG.md)
-[![License: MIT](https://img.shields.io/github/license/Master-Dipankar/seo-suite?style=flat)](LICENSE)
-[![Audit scan](https://github.com/Master-Dipankar/seo-suite/actions/workflows/audit-scan.yml/badge.svg)](https://github.com/Master-Dipankar/seo-suite/actions/workflows/audit-scan.yml)
-[![Open issues](https://img.shields.io/github/issues/Master-Dipankar/seo-suite?style=flat)](https://github.com/Master-Dipankar/seo-suite/issues)
-[![Last commit](https://img.shields.io/github/last-commit/Master-Dipankar/seo-suite?style=flat)](https://github.com/Master-Dipankar/seo-suite/commits/main)
-[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat)](#install)
-[![Skills](https://img.shields.io/badge/skills-37-success?style=flat)](skills/seo/SKILL.md)
-[![Agents](https://img.shields.io/badge/agents-20-success?style=flat)](agents)
-[![Views](https://hits.sh/github.com/Master-Dipankar/seo-suite.svg?label=views&color=informational)](https://hits.sh/github.com/Master-Dipankar/seo-suite/)
+<p align="center">
+  <a href="https://github.com/Master-Dipankar/seo-suite/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Master-Dipankar/seo-suite?style=flat&logo=github"></a>
+  <a href="https://github.com/Master-Dipankar/seo-suite/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/Master-Dipankar/seo-suite?style=flat&logo=github"></a>
+  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMaster-Dipankar%2Fseo-suite%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&color=blue"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/Master-Dipankar/seo-suite?style=flat"></a>
+  <a href="https://github.com/Master-Dipankar/seo-suite/actions/workflows/audit-scan.yml"><img alt="Audit scan" src="https://github.com/Master-Dipankar/seo-suite/actions/workflows/audit-scan.yml/badge.svg"></a>
+  <a href="https://github.com/Master-Dipankar/seo-suite/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/Master-Dipankar/seo-suite?style=flat"></a>
+  <a href="https://github.com/Master-Dipankar/seo-suite/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Master-Dipankar/seo-suite?style=flat"></a>
+  <a href="#install"><img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat"></a>
+  <a href="skills/seo/SKILL.md"><img alt="Skills" src="https://img.shields.io/badge/skills-37-success?style=flat"></a>
+  <a href="agents"><img alt="Agents" src="https://img.shields.io/badge/agents-20-success?style=flat"></a>
+  <a href="https://hits.sh/github.com/Master-Dipankar/seo-suite/"><img alt="Views" src="https://hits.sh/github.com/Master-Dipankar/seo-suite.svg?label=views&color=informational"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> ·
+  <a href="#what-an-analysis-looks-like">Example output</a> ·
+  <a href="#commands-highlights">Commands</a> ·
+  <a href="AUDIT-REPORT.md">Audit report</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
 One SEO toolkit for Claude Code, built by merging three popular open-source SEO skill sets and auditing every file before merging:
 
@@ -37,6 +49,20 @@ In Claude Code:
 ```
 
 Start a new session, then use `/seo`. The skills that run bundled Python tools (Google Search Console, PageSpeed, rendering, drift, crawling) need **Python 3.11–3.14** on your PATH. Then run `/seo setup` once; it installs the Python packages and Chromium into an isolated folder.
+
+## What an analysis looks like
+
+Real output from the bundled tools on **python.org** (2026-11-30). Full write-up and raw JSON: [examples/python-org](examples/python-org/REPORT.md).
+
+| Area | Result |
+|---|---|
+| On-page | 47 checks: no canonical link, short title (21 chars), logo without width/height, 5 H1s, 4 generic link texts |
+| Security and HTTPS | TLS 1.3, valid certificate, HSTS preload-ready, one-hop http→https; CSP is report-only, no `nosniff` |
+| Sitemaps | None declared in robots.txt or found at the common paths |
+| AI-agent readiness | Server-rendered content, robots.txt reachable, real 404s; no llms.txt or Markdown version |
+| Core Web Vitals | **Not measured:** Google's shared keyless quota was exhausted, so the suite said so instead of guessing |
+
+Every finding cites its evidence, and anything the tools couldn't measure is reported as a gap, not filled with estimates.
 
 ## Commands (highlights)
 

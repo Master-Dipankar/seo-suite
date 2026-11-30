@@ -3,3 +3,6 @@ contact_links:
   - name: Report a security vulnerability privately
     url: https://github.com/Master-Dipankar/seo-suite/security/advisories/new
     about: Please don't open a public issue for security problems.
+  - name: Questions and ideas
+    url: https://github.com/Master-Dipankar/seo-suite/discussions
+    about: Ask "how do I...?" questions and share what you built with seo-suite.

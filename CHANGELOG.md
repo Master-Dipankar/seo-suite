@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 (2026-11-30)
+
+- Plugin icon, README banner and a link-preview (social) image
+- Real example output: a page analysis of python.org with the raw tool JSON (`examples/python-org/`)
+- Security automation: Dependabot alerts, fix PRs and weekly updates (`.github/dependabot.yml`),
+  CodeQL code scanning, secret scanning with push protection
+- GitHub Discussions for questions, and issue labels (`safety`, `seo-rule-update`, `new-skill`, ...)
+- Contributor guide, pull request checklist and code of conduct
+
 ## 1.1.0 (2026-11-30)
 
 Fixes found by the new automated audit scan, which caught leftovers the manual cleanup missed:

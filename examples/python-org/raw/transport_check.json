@@ -1,0 +1,146 @@
+{
+  "url": "https://www.python.org/",
+  "host": "www.python.org",
+  "tls": {
+    "host": "www.python.org",
+    "port": 443,
+    "connected_ip": "167.82.56.223",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": "www.python.org",
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "GlobalSign Atlas R3 DV TLS CA 2025 Q4",
+      "organization": "GlobalSign nv-sa"
+    },
+    "not_before": "2026-01-13T13:03:46Z",
+    "not_after": "2027-02-14T13:03:45Z",
+    "days_until_expiry": 75,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "www.python.org",
+      "*.python.org",
+      "python.org"
+    ],
+    "san_count": 3,
+    "covers_host": true,
+    "sibling_host": "python.org",
+    "covers_sibling": true,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_128_GCM_SHA256",
+    "cipher_bits": 128
+  },
+  "headers": {
+    "url": "https://www.python.org/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=63072000; includeSubDomains; preload",
+      "max_age": 63072000,
+      "include_subdomains": true,
+      "preload": true,
+      "meets_preload_requirements": true,
+      "preload_gaps": [],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": []
+    },
+    "csp": {
+      "present": false,
+      "report_only": true,
+      "policies": 1,
+      "issues": [
+        "Only a report-only policy was sent, so nothing is enforced."
+      ]
+    },
+    "x_content_type_options": {
+      "present": false,
+      "value": null,
+      "ok": false
+    },
+    "framing": {
+      "x_frame_options": "SAMEORIGIN",
+      "frame_ancestors": false,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": false,
+      "value": null,
+      "ok": false
+    },
+    "permissions_policy": {
+      "present": false,
+      "feature_policy_present": false
+    },
+    "cookies": []
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://www.python.org/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://www.python.org/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 1,
+      "final_url": "https://www.python.org/",
+      "error": null
+    },
+    "www": {
+      "host": "www.python.org",
+      "sibling_host": "python.org",
+      "host_final_url": "https://www.python.org/",
+      "sibling_final_url": "https://www.python.org/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": true,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "csp-report-only",
+      "severity": "Low",
+      "message": "The Content-Security-Policy is report-only, so nothing is enforced.",
+      "evidence": {
+        "issues": [
+          "Only a report-only policy was sent, so nothing is enforced."
+        ]
+      }
+    },
+    {
+      "id": "nosniff-missing",
+      "severity": "Low",
+      "message": "X-Content-Type-Options is not set to nosniff.",
+      "evidence": {
+        "value": null
+      }
+    },
+    {
+      "id": "referrer-policy-missing",
+      "severity": "Info",
+      "message": "No Referrer-Policy header is sent, so the browser default applies.",
+      "evidence": {}
+    },
+    {
+      "id": "permissions-policy-missing",
+      "severity": "Info",
+      "message": "No Permissions-Policy header is sent.",
+      "evidence": {}
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 2,
+    "Info": 2,
+    "total": 4
+  }
+}
