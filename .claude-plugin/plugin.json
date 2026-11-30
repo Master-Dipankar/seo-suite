@@ -1,0 +1,22 @@
+{
+  "name": "seo-suite",
+  "version": "1.0.0",
+  "description": "Combined, audited SEO suite for Claude Code: claude-seo + SearchFit SEO + marketingskills SEO skills. 37 skills and 20 agents for audits, technical SEO, schema, AI search (GEO), content strategy, links, local, ecommerce and codebase checks. Paid APIs and outward submissions always ask first.",
+  "author": {
+    "name": "Master-Dipankar",
+    "url": "https://github.com/Master-Dipankar"
+  },
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "technical-seo",
+    "schema",
+    "geo",
+    "ai-search",
+    "content-strategy",
+    "backlinks",
+    "local-seo"
+  ],
+  "homepage": "https://github.com/Master-Dipankar/seo-suite",
+  "repository": "https://github.com/Master-Dipankar/seo-suite"
+}

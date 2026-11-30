@@ -1,0 +1,17 @@
+{
+  "name": "seo-suite",
+  "owner": {
+    "name": "Master-Dipankar"
+  },
+  "metadata": {
+    "description": "Marketplace for seo-suite, a combined and audited SEO toolkit for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "seo-suite",
+      "source": "./",
+      "description": "Combined, audited SEO suite (claude-seo + SearchFit SEO + marketingskills SEO skills).",
+      "category": "marketing"
+    }
+  ]
+}

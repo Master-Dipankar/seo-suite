@@ -1,0 +1,5 @@
+The FLOW framework and prompts in skills/seo-flow are (c) Daniel Agrici, licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Source: https://github.com/AgriciDaniel/flow (snapshot synced 2026-04-26).
+Changes in this repository: the remote sync command was removed and the forced output attribution
+line was replaced by credit in CREDITS.md. The prompt texts themselves are unchanged.
