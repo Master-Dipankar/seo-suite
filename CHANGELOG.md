@@ -35,4 +35,3 @@ removed and fixed.
   architecture, link building, directories, free tools) and a read-only codebase-audit agent
 - Ads, paid-partner placements, forced branding and remote-instruction links removed
 - Paid APIs, outward submissions and installs now always ask first
-- Audit-scan GitHub Action and issue templates
