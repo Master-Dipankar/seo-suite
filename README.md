@@ -6,7 +6,7 @@ One SEO toolkit for Claude Code, built by merging three popular open-source SEO 
 - **[SearchFit SEO](https://github.com/searchfit/searchfit-seo)** by SearchFit.ai
 - **[marketingskills](https://github.com/coreyhaines31/marketingskills)** by Corey Haines (the SEO-related skills only)
 
-Not affiliated with Anthropic or with any of the original authors. See [CREDITS.md](CREDITS.md) for exactly what was taken, removed and changed.
+Not affiliated with Anthropic or with any of the original authors. **[AUDIT-REPORT.md](AUDIT-REPORT.md)** lists everything that was cleaned, removed and fixed from each source; [CREDITS.md](CREDITS.md) has the sources and licenses.
 
 ## What's different from the originals
 
