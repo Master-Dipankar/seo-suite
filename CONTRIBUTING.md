@@ -2,6 +2,8 @@
 
 Thanks for helping. This repo is mostly **instructions that Claude follows** (skills, agents, references), plus some Python tools and one hook. A change to a Markdown file can change what Claude does on someone's machine, so contributions are reviewed for safety as carefully as for SEO quality.
 
+Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Ways to help
 
 - **Report a problem:** [open an issue](https://github.com/Master-Dipankar/seo-suite/issues/new/choose). There are templates for bugs, SEO-rule updates, and "unsafe behavior" (something that spent money, installed software, acted without asking, or promoted a product).
