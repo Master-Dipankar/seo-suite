@@ -6,7 +6,8 @@ fail=0
 PROMPT_DIRS=(skills agents hooks scripts extensions data schema)
 
 echo "1. Hidden Unicode (zero-width, bidi controls, BOM, tag characters)"
-hits=$(git ls-files -z | xargs -0 perl -CSD -ne 'print "$ARGV:$.\n" if /[\x{200B}-\x{200F}\x{202A}-\x{202E}\x{2028}-\x{2029}\x{2060}-\x{2069}\x{FEFF}\x{E0000}-\x{E007F}]/; close ARGV if eof' 2>/dev/null)
+# text files only (git grep -I skips binaries such as the PNG artwork)
+hits=$(git grep -I -z --name-only -e '' | xargs -0 perl -CSD -ne 'print "$ARGV:$.\n" if /[\x{200B}-\x{200F}\x{202A}-\x{202E}\x{2028}-\x{2029}\x{2060}-\x{2069}\x{FEFF}\x{E0000}-\x{E007F}]/; close ARGV if eof' 2>/dev/null)
 if [ -n "$hits" ]; then echo "$hits"; fail=1; else echo "   ok"; fi
 
 echo "2. Ads, paid placements, remote-instruction links, removed commands"
