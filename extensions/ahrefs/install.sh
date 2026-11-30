@@ -27,7 +27,7 @@ main() {
 
     if [ ! -d "${SKILL_DIR}/seo" ]; then
         echo "✗ claude-seo base plugin not installed."
-        echo "  Install it first: curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.sh | bash"
+        echo "  Install seo-suite first in Claude Code: /plugin marketplace add Master-Dipankar/seo-suite, then /plugin install seo-suite@seo-suite"
         exit 1
     fi
 

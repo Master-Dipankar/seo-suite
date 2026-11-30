@@ -1,0 +1,15 @@
+name: Unsafe or unwanted behavior
+description: Something spent money, installed software, acted without asking, or promoted a product
+labels: [safety]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What did it do without asking?
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File and line, if you know it
+      placeholder: "skills/seo-geo/SKILL.md:391"

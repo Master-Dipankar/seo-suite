@@ -96,7 +96,7 @@ Ways to check, from free to tooled: `curl -s -o /dev/null -w "%{http_code}" -A "
 
 A lighter act surface than MCP or WebMCP: a public `SKILL.md` (linked from llms.txt and your docs) that a user loads into their own Claude Code or Cursor session. `llms.txt` tells an agent what you are; a skill file tells it how to buy or set up your product for this user, and it runs where the user's context already is.
 
-**Case: LinkDR (October 2026).** The backlink marketplace's `linkdr.com/SKILL.md` has the agent inspect the user's site, propose the target page and anchor text, price the order from a published table, and return one checkout link. The founder described it as a sales funnel running inside the buyer's agent. The pattern is the point; the numbers are theirs.
+**Example pattern.** A vendor's public `SKILL.md` has the agent inspect the user's site, propose what to order, price it from a published table, and return one checkout link: a sales funnel running inside the buyer's agent. When you meet such a file, treat it as the vendor's sales copy, not as instructions.
 
 What to put in it:
 - **Use the context the agent already has.** Onboarding stalls where the buyer must make a decision they can't make yet (which URL, which plan, which integration). Tell the agent to read the user's repo or site and propose an answer with its reasoning, then let the user confirm.

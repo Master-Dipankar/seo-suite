@@ -1,0 +1,29 @@
+name: Bug report
+description: A skill, agent, script or hook did something wrong
+labels: [bug]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command or skill
+      placeholder: "/seo audit https://example.com"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Relevant output or error
+      description: Remove API keys, tokens and private URLs before pasting.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `claude --version`, the seo-suite version, and your Python version
+      placeholder: "Claude Code 2.1.x, seo-suite 1.0.0, Python 3.14"

@@ -13,7 +13,7 @@ Write-Host ""
 $SeoSkillDir = "$env:USERPROFILE\.claude\skills\seo"
 if (-not (Test-Path $SeoSkillDir)) {
     Write-Host "[X] Claude SEO is not installed." -ForegroundColor Red
-    Write-Host "  Install it first: irm https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.ps1 | iex"
+    Write-Host "  Install seo-suite first in Claude Code: /plugin marketplace add Master-Dipankar/seo-suite, then /plugin install seo-suite@seo-suite"
     exit 1
 }
 Write-Host "[OK] Claude SEO detected" -ForegroundColor Green

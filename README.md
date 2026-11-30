@@ -1,5 +1,17 @@
 # seo-suite
 
+[![GitHub stars](https://img.shields.io/github/stars/Master-Dipankar/seo-suite?style=flat&logo=github)](https://github.com/Master-Dipankar/seo-suite/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Master-Dipankar/seo-suite?style=flat&logo=github)](https://github.com/Master-Dipankar/seo-suite/network/members)
+[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMaster-Dipankar%2Fseo-suite%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&color=blue)](CHANGELOG.md)
+[![License: MIT](https://img.shields.io/github/license/Master-Dipankar/seo-suite?style=flat)](LICENSE)
+[![Audit scan](https://github.com/Master-Dipankar/seo-suite/actions/workflows/audit-scan.yml/badge.svg)](https://github.com/Master-Dipankar/seo-suite/actions/workflows/audit-scan.yml)
+[![Open issues](https://img.shields.io/github/issues/Master-Dipankar/seo-suite?style=flat)](https://github.com/Master-Dipankar/seo-suite/issues)
+[![Last commit](https://img.shields.io/github/last-commit/Master-Dipankar/seo-suite?style=flat)](https://github.com/Master-Dipankar/seo-suite/commits/main)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat)](#install)
+[![Skills](https://img.shields.io/badge/skills-37-success?style=flat)](skills/seo/SKILL.md)
+[![Agents](https://img.shields.io/badge/agents-20-success?style=flat)](agents)
+[![Views](https://hits.sh/github.com/Master-Dipankar/seo-suite.svg?label=views&color=informational)](https://hits.sh/github.com/Master-Dipankar/seo-suite/)
+
 One SEO toolkit for Claude Code, built by merging three popular open-source SEO skill sets and auditing every file before merging:
 
 - **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** by Daniel Agrici (the base: 29 skills, 20 agents, Python tools)
@@ -50,3 +62,11 @@ One local hook: after Claude edits an `.html/.jsx/.tsx/.vue/.svelte/.php/.ejs` f
 ## License
 
 MIT for this repository's changes. The original authors' notices are in [LICENSES/](LICENSES) and apply to their portions; the FLOW prompts are CC BY 4.0.
+
+## Contributing and issues
+
+Found a bug, an outdated SEO rule, or something that should ask before it acts? [Open an issue](https://github.com/Master-Dipankar/seo-suite/issues/new/choose). Security problems go through [SECURITY.md](SECURITY.md) instead. Every push and pull request runs the [audit scan](.github/workflows/audit-scan.yml), which blocks hidden Unicode characters, ad and partner links, and broken manifests.
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Master-Dipankar/seo-suite&type=Date)](https://star-history.com/#Master-Dipankar/seo-suite&Date)

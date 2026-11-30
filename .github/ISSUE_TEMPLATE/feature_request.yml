@@ -1,0 +1,15 @@
+name: Feature or SEO rule update
+description: Suggest a new check, a better workflow, or a correction to outdated SEO guidance
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source or evidence
+      description: For SEO rule changes, link the primary source (Google Search Central, a spec, a dated study).

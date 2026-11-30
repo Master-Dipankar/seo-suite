@@ -280,7 +280,7 @@ _CRAWLER_NAME_RE = re.compile(r"[a-z][a-z0-9_.-]*")
 # Rules for other named crawlers are listed as a fact, at most this many.
 ROBOTS_OTHER_AGENTS_MAX = 10
 _UTF8_ALIASES = {"utf8": "utf-8", "utf-8": "utf-8", "unicode-1-1-utf-8": "utf-8"}
-_CONTROL_RE = re.compile(r"[\x00-\x1f\x7f-\x9f​-‏ -‮⁦-⁩]")
+_CONTROL_RE = re.compile(r"[\x00-\x1f\x7f-\x9f\u200b-\u200f\u2028-\u202e\u2066-\u2069]")
 # Scripts written without spaces between words: Han, Hiragana, Katakana, Thai, Lao, Myanmar
 # and Khmer. Korean (Hangul) does use spaces, so it is counted normally.
 _UNSPACED_SCRIPT_RE = re.compile(
@@ -803,7 +803,7 @@ def run_checks(html: str, page_url: str, headers: Optional[dict] = None,
             f"none points to {_trim(page_url, 80)}")
 
     # --- Document basics ------------------------------------------------
-    head_text = re.sub(r"^(?:<!--.*?-->\s*)+", "", html.lstrip().lstrip("﻿").lstrip(), flags=re.S)
+    head_text = re.sub(r"^(?:<!--.*?-->\s*)+", "", html.lstrip().lstrip("\ufeff").lstrip(), flags=re.S)
     has_doctype = head_text[:15].lower().startswith("<!doctype html")
     if not has_doctype:
         add("missing-doctype", f"document starts with: {head_text[:40]}" if head_text else "empty document")

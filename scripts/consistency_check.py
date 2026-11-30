@@ -251,7 +251,7 @@ def check_agent_refs(files, texts):
 def _normalise_newlines(data):
     """Hash lock inputs as LF text so a CRLF checkout matches the baseline.
 
-    The lock is written from LF content (sync_flow.py hashes the fetched text
+    The lock is written from LF content (the original FLOW sync hashed the fetched text
     directly). Git for Windows defaults to core.autocrlf=true, which checks the
     same files out with CRLF, so a byte-for-byte hash flagged every locked file
     as tampered on a stock Windows clone. Only CRLF is folded; any other change
