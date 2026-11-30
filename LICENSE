@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-This repository combines and modifies work by other authors. Their copyright and
-license notices are kept in LICENSES/ and apply to their portions:
-- claude-seo (c) 2026 agricidaniel, MIT: LICENSES/claude-seo-MIT.txt
-- SearchFit SEO (c) 2026 SearchFit.ai, MIT: LICENSES/searchfit-seo-MIT.txt
-- marketingskills (c) 2025 Corey Haines, MIT: LICENSES/marketingskills-MIT.txt
-- FLOW prompts (c) Daniel Agrici, CC BY 4.0: LICENSES/FLOW-CC-BY-4.0.txt

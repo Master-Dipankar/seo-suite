@@ -87,7 +87,7 @@ One local hook: after Claude edits an `.html/.jsx/.tsx/.vue/.svelte/.php/.ejs` f
 
 ## License
 
-MIT for this repository's changes. The original authors' notices are in [LICENSES/](LICENSES) and apply to their portions; the FLOW prompts are CC BY 4.0.
+MIT for this repository's changes ([LICENSE](LICENSE)). This repo combines and modifies other authors' work: see [NOTICE](NOTICE) and [LICENSES/](LICENSES), which apply to their portions. The FLOW prompts are CC BY 4.0.
 
 ## Contributing and issues
 
